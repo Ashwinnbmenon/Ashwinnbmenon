@@ -1,50 +1,143 @@
-<!-- ============ HEADER ============ --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,40:1E3A8A,100:0EA5E9&text=Ashwinn%20B%20Menon&fontColor=F8FAFC&fontSize=58&fontAlignY=40&desc=Frontend%20Developer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Data%20%26%20ML&descSize=20&descAlignY=62&animation=fadeIn" alt="Ashwinn B Menon"/> </p> <p align="center"> <a href="https://ashwinnbmenonportfolio.vercel.app/"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=50&lines=%24+whoami+%E2%86%92+Ashwinn+B+Menon;Building+clean+%26+responsive+web+interfaces;Learning+ethical+hacking+%26+pentesting;Prototyping+data+%26+ML+apps+with+Python;Security-first+mindset%2C+always+shipping+%F0%9F%9A%80" alt="Typing animation"/> </a> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=ashwinnbmenon&label=PROFILE+VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile views"/> <img src="https://img.shields.io/github/followers/ashwinnbmenon?label=FOLLOWERS&style=for-the-badge&color=1E3A8A&logo=github&logoColor=white" alt="Followers"/> <img src="https://img.shields.io/github/stars/ashwinnbmenon?label=STARS&style=for-the-badge&color=0EA5E9&logo=github&logoColor=white" alt="Stars"/> </p> <p align="center"> <a href="https://ashwinnbmenonportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/></a> <a href="https://linkedin.com/in/ashwinn-b-menon"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://tryhackme.com/p/ashwinncyber"><img src="https://img.shields.io/badge/TryHackMe-0F172A?style=for-the-badge&logo=tryhackme&logoColor=38BDF8" alt="TryHackMe"/></a> <a href="https://www.youtube.com/channel/UC9KW9IN103e4WBcl-rr91nA"><img src="https://img.shields.io/badge/YouTube-1E3A8A?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a> <a href="mailto:ashwinnbmenon58@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
-🖥️ whoami
-ts
-const ashwinn = {
-  role:      "Frontend Developer",
-  focus:     ["Cybersecurity", "Ethical Hacking", "Data & ML"],
-  buildsWith:["React", "Next.js", "Tailwind", "Python", "Streamlit"],
-  learning:  ["Pentesting", "Web Vulnerabilities", "System Hardening"],
-  mindset:   "Security-first. Always shipping.",
-  openTo:    ["Internships", "Collaborations", "Cool project ideas"],
-  reachMe:   "ashwinnbmenon58@gmail.com",
-};
+<!-- Animated header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E3A8A,100:0EA5E9&text=Ashwinn%20B%20Menon&fontColor=F8FAFC&fontSize=52&fontAlignY=38&desc=Cybersecurity%20Enthusiast%20%7C%20Data%20Science%2C%20AI%2C%20ML&descSize=18&descAlignY=58&animation=fadeIn" alt="Ashwinn B Menon"/>
+</p>
 
-I design user-centered interfaces and apply secure development practices and pentesting fundamentals to build safer apps. Outside the browser I use Python, Jupyter and Streamlit to prototype data tools, ML apps and security utilities.
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://ashwinnbmenonportfolio.vercel.app/">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Building+clean+%26+responsive+web+interfaces;Learning+ethical+hacking+%26+pentesting;Exploring+data+apps+with+Python+%26+Streamlit;Security-first+mindset%2C+always+shipping" alt="Typing animation"/>
+  </a>
+</p>
 
-⚡ Tech Stack
-<div align="center">
+<p align="center">
+  <a href="https://ashwinnbmenonportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/ashwinn-b-menon"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://tryhackme.com/p/ashwinncyber"><img src="https://img.shields.io/badge/TryHackMe-1E293B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
+  <a href="mailto:ashwinnbmenon58@gmail.com"><img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-🎨 Frontend
+---
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,figma&theme=dark" alt="Frontend"/>
+## About Me
 
-🐍 Python & Data
+I am a **frontend developer** with a strong interest in **cybersecurity** and **ethical hacking**. I design user-centered interfaces and apply secure development practices and penetration testing fundamentals to build safer applications. I also work with **Python, Jupyter Notebook and Streamlit** to prototype data tools and security utilities.
 
-<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib"/>
 
-🔐 Cybersecurity
 
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/> <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap"/> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/> <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+## Tech Stack
 
-🧰 Tools
+**Languages & Frontend**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tools"/> </div>
-🚀 Featured Projects
-<table> <tr> <td width="33%" valign="top"> <h3>🛡️ Cybersecurity Fundamentals Lab</h3> <p>Two-month cybersecurity journey documenting networking, OSINT and security tooling.</p> <p><code>Linux</code> <code>Networking</code> <code>OSINT</code></p> <a href="https://github.com/Ashwinnbmenon/Cybersecurity-Fundamentals-Lab"><img src="https://img.shields.io/badge/View_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View"/></a> </td> <td width="33%" valign="top"> <h3>🚦 TrafficPulse-AI</h3> <p>ML-based web app that predicts traffic congestion.</p> <p><code>Python</code> <code>Machine Learning</code> <code>Web App</code></p> <a href="https://github.com/Ashwinnbmenon/TrafficPulse-AI"><img src="https://img.shields.io/badge/View_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View"/></a> </td> <td width="33%" valign="top"> <h3>🏧 ATM Python</h3> <p>OOP-based ATM system with secure PIN authentication, deposits, withdrawals and transaction validation.</p> <p><code>Python</code> <code>OOP</code></p> <a href="https://github.com/Ashwinnbmenon/ATM-Python-project"><img src="https://img.shields.io/badge/View_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View"/></a> </td> </tr> </table> <p align="center"> <a href="https://github.com/Ashwinnbmenon/Cybersecurity-Fundamentals-Lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ashwinnbmenon&repo=Cybersecurity-Fundamentals-Lab&theme=tokyonight&hide_border=false&border_color=1E3A8A&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0" alt="Cybersecurity Fundamentals Lab"/></a> <a href="https://github.com/Ashwinnbmenon/TrafficPulse-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ashwinnbmenon&repo=TrafficPulse-AI&theme=tokyonight&hide_border=false&border_color=1E3A8A&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0" alt="TrafficPulse-AI"/></a> </p>
-🧭 Roadmap
-Status	Project	What I'm building	Stack
-🚧 In progress	Personal Portfolio v2	Redesigned portfolio with smooth animations, dark mode and project case studies.	Next.js Tailwind Framer Motion
-🧪 Planned	Network Scanner Dashboard	Streamlit dashboard that visualizes Nmap scan results with charts and exportable reports.	Python Streamlit Nmap
-🧪 Planned	Security Log Analyzer	Notebook workflow to parse and visualize auth and web server logs for suspicious activity.	Python Jupyter Pandas
-🧪 Planned	Web Vulnerability Lab Notes	OWASP Top 10 lab write-ups with proof-of-concept notes and mitigations.	Burp Suite OWASP Markdown
-💡 Idea	Password Strength Checker	Browser tool that scores password strength locally, with no data sent anywhere.	React JavaScript
-📚 Currently Learning
-<p align="center"> <img src="https://img.shields.io/badge/Frontend-React_%C2%B7_Next.js_%C2%B7_Tailwind-0EA5E9?style=for-the-badge" alt="Frontend"/> <img src="https://img.shields.io/badge/Security-Pentesting_%C2%B7_Web_Vulns_%C2%B7_Hardening-1E3A8A?style=for-the-badge" alt="Security"/> <img src="https://img.shields.io/badge/Data-Jupyter_%C2%B7_Streamlit_%C2%B7_Pandas-38BDF8?style=for-the-badge&labelColor=020617" alt="Data"/> </p>
-🏅 Certifications & Achievements
-<p align="center"> <img src="https://img.shields.io/badge/Google_Analytics-Certificate-F9AB00?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics"/> <img src="https://img.shields.io/badge/Google_Ads-Display_Certification-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads"/> <img src="https://img.shields.io/badge/Zoople-Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/> <img src="https://img.shields.io/badge/RCSS_Ernakulam-National_Tech_Fest-1E3A8A?style=for-the-badge" alt="RCSS Ernakulam"/> </p>
-📊 GitHub Analytics
-<p align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=ashwinnbmenon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&ring_color=0EA5E9&include_all_commits=true" alt="GitHub Stats"/> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwinnbmenon&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages"/> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=ashwinnbmenon&theme=tokyonight&hide_border=true&background=020617&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub Streak"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashwinnbmenon&theme=react-dark&hide_border=true&bg_color=020617&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&area_color=1E3A8A" alt="Contribution Graph"/> </p> <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=ashwinnbmenon&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub Trophies"/> </p>
-📬 Get In Touch
-<p align="center"> <b>Got a frontend project, a security idea, or just want to say hi? Let's talk.</b> </p> <p align="center"> <a href="mailto:ashwinnbmenon58@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email"/></a> &nbsp; <a href="https://linkedin.com/in/ashwinn-b-menon"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"/></a> &nbsp; <a href="https://github.com/Ashwinnbmenon"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/></a> &nbsp; <a href="https://www.youtube.com/channel/UC9KW9IN103e4WBcl-rr91nA"><img src="https://skillicons.dev/icons?i=youtube" width="48" alt="YouTube"/></a> </p> <p align="center"> <i>"Build it clean. Break it ethically. Ship it secure."</i> </p> <!-- ============ FOOTER ============ --> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0EA5E9,50:1E3A8A,100:020617&section=footer" alt="Footer"/> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,react,nextjs,&theme=dark" alt="Languages and frontend"/>
+</p>
+
+**Data, Notebooks & Python Tooling**
+
+<p>
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib"/>
+</p>
+
+**Cybersecurity & Systems**
+
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
+**Dev Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma&theme=dark" alt="Dev tools"/>
+</p>
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack | Link |
+|:--------|:------------|:------|:----:|
+| **Cybersecurity Fundamentals Lab** | Two-month cybersecurity journey documenting networking, OSINT and security tooling. | `Linux` `Networking` `OSINT` | [View](https://github.com/Ashwinnbmenon/Cybersecurity-Fundamentals-Lab) |
+| **ATM Python** | OOP-based ATM system with secure PIN authentication, deposits, withdrawals and transaction validation. | `Python` `OOP` | [View](https://github.com/Ashwinnbmenon/ATM-Python-project) |
+| **TrafficPulse-AI** | TrafficPulse AI is an ML-based web app that predicts traffic congestion. | `Python` `OOP` | [View](https://github.com/Ashwinnbmenon/TrafficPulse-AI) |
+
+---
+
+## Upcoming Projects
+
+A look at what I am building next.
+
+| Status | Project | Description | Stack | Link |
+|:------:|:--------|:------------|:------|:----:|
+| 🚧 In Progress | **Personal Portfolio v2** | Redesigned portfolio with smooth animations, dark mode and project case studies. | `Next.js` `Tailwind` `Framer Motion` | [Live](https://ashwinnbmenonportfolio.vercel.app/) |
+| 🧪 Planned | **Network Scanner Dashboard** | Streamlit dashboard that visualizes Nmap scan results with charts and exportable reports. | `Python` `Streamlit` `Nmap` | [Repo](https://github.com/Ashwinnbmenon/Network-Scanner-Dashboard) |
+| 🧪 Planned | **Security Log Analyzer** | Jupyter Notebook workflow to parse and visualize authentication and web server logs for suspicious activity. | `Python` `Jupyter` `Pandas` | [Repo](https://github.com/Ashwinnbmenon/Security-Log-Analyzer) |
+| 🧪 Planned | **Web Vulnerability Lab Notes** | Write-ups of OWASP Top 10 labs with proof-of-concept notes and mitigations. | `Burp Suite` `OWASP` `Markdown` | [Repo](https://github.com/Ashwinnbmenon/Web-Vulnerability-Lab-Notes) |
+| 💡 Idea | **Password Strength Checker** | Browser-based tool that scores password strength locally with no data sent anywhere. | `React` `JavaScript` | [Repo](https://github.com/Ashwinnbmenon/Password-Strength-Checker) |
+
+---
+
+## Currently Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Frontend-React_%C2%B7_Next.js_%C2%B7_Tailwind-0EA5E9?style=flat-square" alt="Frontend"/>
+  <img src="https://img.shields.io/badge/Security-Pentesting_%C2%B7_Web_Vulns_%C2%B7_Hardening-1E3A8A?style=flat-square" alt="Security"/>
+  <img src="https://img.shields.io/badge/Data-Jupyter_%C2%B7_Streamlit_%C2%B7_Pandas-F37626?style=flat-square" alt="Data"/>
+</p>
+
+---
+
+## Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Analytics-Certificate-F9AB00?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
+  <img src="https://img.shields.io/badge/Google_Ads-Display_Certification-4285F4?style=flat-square&logo=googleads&logoColor=white" alt="Google Ads"/>
+  <img src="https://img.shields.io/badge/RCSS_Ernakulam-National_Tech_Fest-0F172A?style=flat-square" alt="RCSS"/>
+  <img src="https://img.shields.io/badge/Zoople-Flutter_Developer-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+</p>
+
+---
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashwinnbmenon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwinnbmenon&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.vercel.app?user=ashwinnbmenon&theme=tokyonight&hide_border=true&background=0F172A" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashwinnbmenon&theme=react-dark&hide_border=true&bg_color=0F172A&color=0EA5E9&line=1E3A8A&point=F8FAFC" alt="Contribution Graph"/>
+</p>
+
+---
+
+## Get In Touch
+
+I am always happy to talk about frontend development, security, or a project idea.
+
+<p align="center">
+  <a href="mailto:ashwinnbmenon58@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email"/></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/ashwinn-b-menon"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://github.com/Ashwinnbmenon"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/></a>
+  &nbsp;
+  <a href="https://www.youtube.com/channel/UC9KW9IN103e4WBcl-rr91nA"><img src="https://skillicons.dev/icons?i=youtube" width="48" alt="YouTube"/></a>
+</p>
+
+<!-- Animated footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0EA5E9,50:1E3A8A,100:0F172A&section=footer" alt="Footer"/>
+</p>
