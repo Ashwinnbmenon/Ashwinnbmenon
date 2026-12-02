@@ -1,6 +1,6 @@
 <!-- Animated header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E3A8A,100:0EA5E9&text=Ashwinn%20B%20Menon&fontColor=F8FAFC&fontSize=52&fontAlignY=38&desc=Cybersecurity%20Enthusiast%20%7C%20Data%20Science%2C%20AI%2C%20ML&descSize=18&descAlignY=58&animation=fadeIn" alt="Ashwinn B Menon"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E3A8A,100:0EA5E9&text=Ashwinn%20B%20Menon&fontColor=F8FAFC&fontSize=52&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Cybersecurity%20%7C%20Data%20%26%20ML&descSize=18&descAlignY=58&animation=fadeIn" alt="Ashwinn B Menon"/>
 </p>
 
 <!-- Typing animation -->
@@ -19,24 +19,29 @@
 
 ---
 
-## About Me
+## 👋 About Me
 
-I am a **frontend developer** with a strong interest in **cybersecurity** and **ethical hacking**. I design user-centered interfaces and apply secure development practices and penetration testing fundamentals to build safer applications. I also work with **Python, Jupyter Notebook and Streamlit** to prototype data tools and security utilities.
+I'm a **frontend developer** who builds clean, responsive interfaces and cares just as much about how they can be **attacked** as how they look. I'm learning **ethical hacking and penetration testing** so I can ship safer apps, and I use **Python, Jupyter and Streamlit** to prototype data tools, ML apps and security utilities.
 
+- 🎨 Building user-centered UIs with React and Next.js
+- 🔐 Practising pentesting fundamentals on TryHackMe and in my own lab
+- 📊 Prototyping data and ML tools in Python
+- 📫 Open to collaborations, internships and project ideas
 
+---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Languages & Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,react,nextjs,&theme=dark" alt="Languages and frontend"/>
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,react,nextjs,tailwind&theme=dark" alt="Languages and frontend"/>
 </p>
 
 **Data, Notebooks & Python Tooling**
 
 <p>
-  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
@@ -61,52 +66,50 @@ I am a **frontend developer** with a strong interest in **cybersecurity** and **
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description | Stack | Link |
-|:--------|:------------|:------|:----:|
-| **Cybersecurity Fundamentals Lab** | Two-month cybersecurity journey documenting networking, OSINT and security tooling. | `Linux` `Networking` `OSINT` | [View](https://github.com/Ashwinnbmenon/Cybersecurity-Fundamentals-Lab) |
-| **ATM Python** | OOP-based ATM system with secure PIN authentication, deposits, withdrawals and transaction validation. | `Python` `OOP` | [View](https://github.com/Ashwinnbmenon/ATM-Python-project) |
-| **TrafficPulse-AI** | TrafficPulse AI is an ML-based web app that predicts traffic congestion. | `Python` `OOP` | [View](https://github.com/Ashwinnbmenon/TrafficPulse-AI) |
-
----
-
-## Upcoming Projects
-
-A look at what I am building next.
-
-| Status | Project | Description | Stack | Link |
-|:------:|:--------|:------------|:------|:----:|
-| 🚧 In Progress | **Personal Portfolio v2** | Redesigned portfolio with smooth animations, dark mode and project case studies. | `Next.js` `Tailwind` `Framer Motion` | [Live](https://ashwinnbmenonportfolio.vercel.app/) |
-| 🧪 Planned | **Network Scanner Dashboard** | Streamlit dashboard that visualizes Nmap scan results with charts and exportable reports. | `Python` `Streamlit` `Nmap` | [Repo](https://github.com/Ashwinnbmenon/Network-Scanner-Dashboard) |
-| 🧪 Planned | **Security Log Analyzer** | Jupyter Notebook workflow to parse and visualize authentication and web server logs for suspicious activity. | `Python` `Jupyter` `Pandas` | [Repo](https://github.com/Ashwinnbmenon/Security-Log-Analyzer) |
-| 🧪 Planned | **Web Vulnerability Lab Notes** | Write-ups of OWASP Top 10 labs with proof-of-concept notes and mitigations. | `Burp Suite` `OWASP` `Markdown` | [Repo](https://github.com/Ashwinnbmenon/Web-Vulnerability-Lab-Notes) |
-| 💡 Idea | **Password Strength Checker** | Browser-based tool that scores password strength locally with no data sent anywhere. | `React` `JavaScript` | [Repo](https://github.com/Ashwinnbmenon/Password-Strength-Checker) |
+| Project | What it does | Stack | Link |
+|:--------|:-------------|:------|:----:|
+| **Cybersecurity Fundamentals Lab** | Two-month cybersecurity journey documenting networking, OSINT and security tooling. | `Linux` `Networking` `OSINT` | [View →](https://github.com/Ashwinnbmenon/Cybersecurity-Fundamentals-Lab) |
+| **TrafficPulse-AI** | ML-based web app that predicts traffic congestion. | `Python` `Machine Learning` `Web App` | [View →](https://github.com/Ashwinnbmenon/TrafficPulse-AI) |
+| **ATM Python** | OOP-based ATM system with secure PIN authentication, deposits, withdrawals and transaction validation. | `Python` `OOP` | [View →](https://github.com/Ashwinnbmenon/ATM-Python-project) |
 
 ---
 
-## Currently Learning
+## 🧭 Roadmap
+
+| Status | Project | Description | Stack |
+|:------:|:--------|:------------|:------|
+| 🚧 In progress | **[Personal Portfolio v2](https://ashwinnbmenonportfolio.vercel.app/)** | Redesigned portfolio with smooth animations, dark mode and project case studies. | `Next.js` `Tailwind` `Framer Motion` |
+| 🧪 Planned | **Network Scanner Dashboard** | Streamlit dashboard that visualizes Nmap scan results with charts and exportable reports. | `Python` `Streamlit` `Nmap` |
+| 🧪 Planned | **Security Log Analyzer** | Notebook workflow to parse and visualize auth and web server logs for suspicious activity. | `Python` `Jupyter` `Pandas` |
+| 🧪 Planned | **Web Vulnerability Lab Notes** | OWASP Top 10 lab write-ups with proof-of-concept notes and mitigations. | `Burp Suite` `OWASP` `Markdown` |
+| 💡 Idea | **Password Strength Checker** | Browser tool that scores password strength locally, with no data sent anywhere. | `React` `JavaScript` |
+
+---
+
+## 📚 Currently Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Frontend-React_%C2%B7_Next.js_%C2%B7_Tailwind-0EA5E9?style=flat-square" alt="Frontend"/>
-  <img src="https://img.shields.io/badge/Security-Pentesting_%C2%B7_Web_Vulns_%C2%B7_Hardening-1E3A8A?style=flat-square" alt="Security"/>
-  <img src="https://img.shields.io/badge/Data-Jupyter_%C2%B7_Streamlit_%C2%B7_Pandas-F37626?style=flat-square" alt="Data"/>
+  <img src="https://img.shields.io/badge/Frontend-React_%C2%B7_Next.js_%C2%B7_Tailwind-0EA5E9?style=for-the-badge" alt="Frontend"/>
+  <img src="https://img.shields.io/badge/Security-Pentesting_%C2%B7_Web_Vulns_%C2%B7_Hardening-1E3A8A?style=for-the-badge" alt="Security"/>
+  <img src="https://img.shields.io/badge/Data-Jupyter_%C2%B7_Streamlit_%C2%B7_Pandas-F37626?style=for-the-badge" alt="Data"/>
 </p>
 
 ---
 
-## Certifications
+## 🏅 Certifications
 
 <p>
-  <img src="https://img.shields.io/badge/Google_Analytics-Certificate-F9AB00?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
-  <img src="https://img.shields.io/badge/Google_Ads-Display_Certification-4285F4?style=flat-square&logo=googleads&logoColor=white" alt="Google Ads"/>
-  <img src="https://img.shields.io/badge/RCSS_Ernakulam-National_Tech_Fest-0F172A?style=flat-square" alt="RCSS"/>
-  <img src="https://img.shields.io/badge/Zoople-Flutter_Developer-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Google_Analytics-Certificate-F9AB00?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
+  <img src="https://img.shields.io/badge/Google_Ads-Display_Certification-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads"/>
+  <img src="https://img.shields.io/badge/Zoople-Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/RCSS_Ernakulam-National_Tech_Fest-0F172A?style=for-the-badge" alt="RCSS Ernakulam"/>
 </p>
 
 ---
 
-## GitHub Analytics
+## 📈 GitHub Analytics
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashwinnbmenon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="GitHub Stats"/>
@@ -123,9 +126,9 @@ A look at what I am building next.
 
 ---
 
-## Get In Touch
+## 📬 Get In Touch
 
-I am always happy to talk about frontend development, security, or a project idea.
+Happy to talk frontend, security, or a project idea. Reach out anywhere:
 
 <p align="center">
   <a href="mailto:ashwinnbmenon58@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email"/></a>
